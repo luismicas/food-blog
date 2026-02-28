@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Table Abroad &mdash; A Food &amp; Travel Journal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">Our Table Abroad</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">A Food &amp; Travel Journal</p>
+      <h1 class="hero-title">Our Table Abroad</h1>
+      <p class="hero-description">Exploring the world one plate at a time &mdash; a collection of unforgettable meals from our favorite restaurants around the globe.</p>
+      <a href="#gallery" class="hero-btn">View the Gallery</a>
+    </div>
+  </header>
+
+  <!-- Gallery Section -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <h2 class="section-title">Our Culinary Adventures</h2>
+      <p class="section-subtitle">Click any photo to see it up close</p>
+
+      <!-- Filter Buttons -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <!-- Filters are generated dynamically from data-city attributes -->
+      </div>
+
+      <!-- Photo Grid -->
+      <div class="photo-grid" id="photoGrid">
+
+        <!-- ============================================================
+             HOW TO ADD YOUR OWN PHOTOS
+             ============================================================
+             1. Place your image file in the "images/" folder.
+             2. Copy one of the <div class="photo-card"> blocks below.
+             3. Update the following:
+                - src         : path to your image, e.g. "images/my-photo.jpg"
+                - alt         : describe the dish
+                - data-city   : city name (used for filtering)
+                - h3          : name of the dish
+                - .card-meta  : restaurant name & city
+             4. Save and refresh the page!
+             ============================================================ -->
+
+        <div class="photo-card" data-city="Paris">
+          <div class="card-image">
+            <img src="images/placeholder-1.svg" alt="Duck confit with roasted vegetables" loading="lazy">
+            <div class="card-overlay">
+              <span class="zoom-icon">&#x1F50D;</span>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>Duck Confit</h3>
+            <p class="card-meta">Le Petit Cler &bull; Paris, France</p>
+          </div>
+        </div>
+
+        <div class="photo-card" data-city="Tokyo">
+          <div class="card-image">
+            <img src="images/placeholder-2.svg" alt="Omakase sushi platter" loading="lazy">
+            <div class="card-overlay">
+              <span class="zoom-icon">&#x1F50D;</span>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>Omakase Sushi</h3>
+            <p class="card-meta">Sukiyabashi Jiro &bull; Tokyo, Japan</p>
+          </div>
+        </div>
+
+        <div class="photo-card" data-city="Rome">
+          <div class="card-image">
+            <img src="images/placeholder-3.svg" alt="Cacio e pepe pasta" loading="lazy">
+            <div class="card-overlay">
+              <span class="zoom-icon">&#x1F50D;</span>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>Cacio e Pepe</h3>
+            <p class="card-meta">Roscioli &bull; Rome, Italy</p>
+          </div>
+        </div>
+
+        <div class="photo-card" data-city="Barcelona">
+          <div class="card-image">
+            <img src="images/placeholder-4.svg" alt="Patatas bravas with aioli" loading="lazy">
+            <div class="card-overlay">
+              <span class="zoom-icon">&#x1F50D;</span>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>Patatas Bravas</h3>
+            <p class="card-meta">Cal Pep &bull; Barcelona, Spain</p>
+          </div>
+        </div>
+
+        <div class="photo-card" data-city="Paris">
+          <div class="card-image">
+            <img src="images/placeholder-5.svg" alt="Crème brûlée dessert" loading="lazy">
+            <div class="card-overlay">
+              <span class="zoom-icon">&#x1F50D;</span>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>Cr&egrave;me Br&ucirc;l&eacute;e</h3>
+            <p class="card-meta">Caf&eacute; de Flore &bull; Paris, France</p>
+          </div>
+        </div>
+
+        <div class="photo-card" data-city="Tokyo">
+          <div class="card-image">
+            <img src="images/placeholder-6.svg" alt="Tonkotsu ramen with soft egg" loading="lazy">
+            <div class="card-overlay">
+              <span class="zoom-icon">&#x1F50D;</span>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>Tonkotsu Ramen</h3>
+            <p class="card-meta">Ichiran &bull; Tokyo, Japan</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <h2 class="section-title">About Us</h2>
+        <p>We're a couple who believe that the best way to experience a new place is through its food. From tiny street-side stalls to Michelin-starred dining rooms, every meal tells a story about the people, culture, and traditions behind it.</p>
+        <p>This site is our personal collection of those stories &mdash; captured one photo at a time. We hope it inspires you to seek out your own unforgettable meals, wherever your travels may take you.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-number" id="cityCount">4</span>
+          <span class="stat-label">Cities Visited</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" id="dishCount">6</span>
+          <span class="stat-label">Dishes Captured</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" id="countryCount">4</span>
+          <span class="stat-label">Countries Explored</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Our Table Abroad. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous photo">&#10094;</button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next photo">&#10095;</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
